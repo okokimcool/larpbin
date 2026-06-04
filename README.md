@@ -1,0 +1,1 @@
+Starter Next.js template for Vercel.
